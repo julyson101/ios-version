@@ -1,0 +1,18 @@
+# Virtual environment
+iosver-venv/
+
+# Python cache
+__pycache__
+*.pyc
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+
+# Logs
+logs/
+*.log
+

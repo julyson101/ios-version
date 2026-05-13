@@ -16,3 +16,6 @@ __pycache__
 logs/
 *.log
 
+# Output
+output/
+
